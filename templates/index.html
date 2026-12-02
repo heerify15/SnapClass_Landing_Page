@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!--Make the page Mobile Responsive-->
     <title>SnapClass | AI powered Smart Attendance System</title>
     <link rel="stylesheet" href="{{  url_for('static', filename='css/style.css')   }}">
     <link rel="icon" type="image/png" href="{{  url_for('static', filename='img/logo.png')   }}">
@@ -18,7 +18,7 @@
             <a href="#">Home</a>
             <a href="#features">Features</a>
             <a href="#journey">Journey</a>
-            <a href="#techstack">Teck Stack</a>
+            <a href="#techstack">Tech Stack</a>
         </div>
 
         <div class="nav-cta">
@@ -48,7 +48,7 @@
                 <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 24 24" height="20px" width="20px" xmlns="http://www.w3.org/2000/svg"><path d="M18.25 15.5a.75.75 0 0 1-.75-.75V7.56L7.28 17.78a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734L16.44 6.5H9.25a.75.75 0 0 1 0-1.5h9a.75.75 0 0 1 .75.75v9a.75.75 0 0 1-.75.75Z"></path></svg>
             </a>
 
-            <a href="journey" class="link-action">Explore journey</a>
+            <a href="#journey" class="link-action">Explore journey</a>
         </div>
 
         <div class="floating-card card-left">
@@ -100,10 +100,202 @@
         </div>
     </section>
 
+    <section id="journey" class="teacher-journey">
+        <div class="flow-container">
+            <div class="section-tag" style="text-align: center; margin-bottom: 40px; display: block;">--Workflow--</div>
+            <h2 style="text-align: center; font-size: 3.5rem; margin-bottom: 80px;">Teacher's Journey</h2>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 01</div>
+                    <h3>Secure Login</h3>
+                    <p>Start your session with our high-security 
+                        authentication portal. Your data is encrypted 
+                        and synced across all your devices.</p>
+                </div>
+                <div class="flow-img">
+                    <img src="{{  url_for('static', filename='img/demo/snap-teacher-flow-1-login.jpg')   }}" alt="Login Portal">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 02</div>
+                    <h3>Interactive Dashboard</h3>
+                    <p>Manage all your subjects, attendance logs, and 
+                        student rosters from a single, beautiful 
+                        unified stream.</p>
+                </div>
+                <div class="flow-img">
+                    <img src="{{  url_for('static', filename='img/demo/snap-teacher-flow-2-dashboard_tab1.jpg')   }}" alt="Teacher Dashboard">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 03</div>
+                    <h3>Course Management</h3>
+                    <p>Creating a new subject is a breeze. Just name it, 
+                        and SnapClass generates everything you need to
+                        start tracking.</p>
+                </div>
+                <div class="flow-img">
+                    <img src="{{  url_for('static', filename='img/demo/snap-teacher-flow-3-create-course.jpg')   }}" alt="Create Course">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 04</div>
+                    <h3>Smart Course Enrollment</h3>
+                    <p>Joining a course is effortless. Teachers simply share 
+                        a unique QR code or enrollment link, allowing students 
+                        to scan or paste it and instantly enroll in the class.</p>
+                </div>
+                <div class="flow-img">
+                    <img src="{{  url_for('static', filename='img/demo/snap-student-flow-2-enroll-qrcode.jpg')   }}" alt="Records Management">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 05</div>
+                    <h3>Face ID Attendance</h3>
+                    <p>Use high-speed computer vision to scan the 
+                        entire room. Our AI identifies every student 
+                        from a single class photo in milliseconds.</p>
+                </div>
+                <div class="flow-img">
+                    <img src="{{  url_for('static', filename='img/demo/snap-teacher-flow-5.2-photo-attendance.png')   }}" alt="Face ID Attendance">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 06</div>
+                    <h3>Voice ID Attendance</h3>
+                    <p>Switch to voice mode for a futuristic roll-call. 
+                        Students speak sequentially, and our AI matches
+                        their unique voice signatures.</p>
+                </div>
+                <div class="flow-img">
+                    <img src="{{  url_for('static', filename='img/demo/snap-teacher-flow-5.1-voice-attendance.png')   }}" alt="Voice ID Attendance">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">STEP 07</div>
+                    <h3>Actionable Records</h3>
+                    <p>Review and manage historical logs. 
+                        View confidence scores, download CSV reports, 
+                        and track long-term attendance trends.</p>
+                </div>
+                <div class="flow-img">
+                    <img src="{{  url_for('static', filename='img/demo/snap-teacher-flow-5-see-stored-records.jpg')   }}" alt="Records Management">
+                </div>
+            </div>
+        </div>
+        <hr>
+    </section>
+
     <section class="purple-section">
-        <h2>Ready to upgrade your classroom ?</h2>
+        <h2>Ready to upgrade your classroom?</h2>
         <p>Join thousands of educators who have simplified their day with SnapClass. The smartest AI powered attendance system is just one click away.</p>
         <a href="https://snapclass-ai-powered-smart-attendance-system.streamlit.app/">Start AI Attendance Now</a>
+    </section>
+
+    <hr>
+
+    <section id="student-journey" class="teacher-journey"> <!--Class name is teacher-journey to keep the same styling-->
+        <div class="flow-container">
+            <div class="section-tag" style="text-align: center; margin-bottom: 40px; display: block;">--Workflow--</div>
+            <h2 style="text-align: center; font-size: 3.5rem; margin-bottom: 80px;">Student's Journey</h2>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">Phase 01</div>
+                    <h3>Instant Enrollment</h3>
+                    <p>Students join courses in seconds using 
+                        unique QR codes or course links provided by their
+                        teachers. No tedious sign-up forms.</p>
+                </div>
+                <div class="flow-img">
+                    <img src="{{  url_for('static', filename='img/demo/snap-student-flow-2-enroll.jpg')   }}" alt="Login Portal">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">Phase 02</div>
+                    <h3>Biometric Registration</h3>
+                    <p>Students register their FaceID and VoiceID once. 
+                        Our AI securely stores these biometrics for
+                        all future class sessions.</p>
+                </div>
+                <div class="flow-img">
+                    <img src="{{  url_for('static', filename='img/demo/snap-student-flow-1-login.jpg')   }}" alt="Teacher Dashboard">
+                </div>
+            </div>
+
+            <div class="flow-step">
+                <div class="flow-content">
+                    <div class="step-badge">Phase 03</div>
+                    <h3>Personal Dashboard</h3>
+                    <p>A unified view for students to track their 
+                        attendance percentage across all subjects and
+                        receive real-time updates.</p>
+                </div>
+                <div class="flow-img">
+                    <img src="{{  url_for('static', filename='img/demo/snap-student-flow-3-dashboard.jpg')   }}" alt="Create Course">
+                </div>
+            </div>
+        </div>
+        <hr>
+    </section>
+
+    <section id="techstack" class="tech-stack">
+        <div class="section-tag">-- Our Backend --</div>
+
+        <h2>Advanced Tech Stack</h2>
+
+        <div class="tech-grid">
+            <div class="tech-item">
+                <div class="tech-card">
+                    <div class="t-icon">⚡</div>
+                    <h4>Streamlit & Flask</h4>
+                    <p>Reactive frontend architecture paired with a robust Flask landing layer.</p>
+                    <div class="tech-tag">Platform</div>
+                </div>
+            </div>
+
+            <div class="tech-item">
+                <div class="tech-card">
+                    <div class="t-icon">👁️</div>
+                    <h4>Face Registration</h4>
+                    <p>Leveraging FaceRecognition and Dlib for high-fidelity facial biometrics.</p>
+                    <div class="tech-tag">Vision AI</div>
+                </div>
+            </div>
+
+            <div class="tech-item">
+                <div class="tech-card">
+                    <div class="t-icon">🎙️</div>
+                    <h4>Voice Embeddings</h4>
+                    <p>Utilizing Resemblyzer and Librosa for unique student voice signatures.</p>
+                    <div class="tech-tag">Audio AI</div>
+                </div>
+            </div>
+
+            <div class="tech-item">
+                <div class="tech-card">
+                    <div class="t-icon">☁️</div>
+                    <h4>Supabase Cloud</h4>
+                    <p>Real-time PostgreSQL infrastructure with secure auth and sync.</p>
+                    <div class="tech-tag">Storage</div>
+                </div>
+            </div>
+        </div>
     </section>
 
     <footer class="main-footer">
