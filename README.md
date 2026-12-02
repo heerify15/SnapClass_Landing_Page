@@ -1,8 +1,9 @@
 # 🎓 SnapClass – AI-Powered Smart Attendance System
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-Flask-blue?style=for-the-badge&logo=flask" />
-  <img src="https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel" />
+  <img src="https://img.shields.io/badge/Backend-Python%20%7C%20Flask-blue?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/Frontend-HTML%20%7C%20CSS-orange?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel&logoColor=white" />
 </p>
 
 <p align="center">
@@ -80,7 +81,6 @@ A walkthrough of the student experience:
 | Flask | Web application framework |
 | HTML5 | Website structure |
 | CSS3 | Styling and responsive layouts |
-| JavaScript | Frontend interactions |
 | Vercel | Cloud deployment |
 
 ## 📂 Project Structure
