@@ -2,7 +2,6 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-Flask-blue?style=for-the-badge&logo=flask" />
-  <img src="https://img.shields.io/badge/Frontend-HTML5%20%7C%20CSS3%20%7C%20JavaScript-orange?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Deployment-Vercel-black?style=for-the-badge&logo=vercel" />
 </p>
 
@@ -26,7 +25,7 @@
 
 **SnapClass** is an AI-powered smart attendance platform designed to transform traditional classroom attendance through intelligent automation.
 
-This repository contains the official **SnapClass Landing Page**, developed using Flask, HTML5, CSS3, and JavaScript.
+This repository contains the official **SnapClass Landing Page**, developed using Flask, HTML5, CSS3.
 
 The website introduces the platform, highlights its AI-powered capabilities, and provides an interactive walkthrough of the teacher and student experiences.
 
