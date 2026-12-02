@@ -1,0 +1,364 @@
+@import url('https://fonts.googleapis.com/css2?family=Climate+Crisis&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+
+:root { /*Variable*/
+    --bg-main: #F0F4FF;
+    --primary: #5865F2;
+    --text-muted: #64748B;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-main);
+    font-family: "Outfit", sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, h4 {
+    font-family: "Climate Crisis", sans-serif;
+    line-height: 1.1;
+    word-break: break-word;
+}
+
+/*Navbar*/
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 80px;
+    background-color: black;
+    position: sticky;
+    top: 0px;
+    z-index: 999;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo img {
+    height: 38px;
+    width: auto;
+}
+
+.logo-text {
+    font-family: "Climate Crisis", sans-serif;
+    font-size: 1.6rem;
+    color: white;
+    line-height: 0.8;
+    font-weight: 500;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+    color: var(--primary);
+}
+
+.btn-pill {
+    background-color: white;
+    font-weight: bold;
+    color: black;
+    padding: 13px 32px;
+    border-radius: 100px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.btn-pill:hover {
+    background-color: #F0F0F0;
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    background-color: white;
+    border: 1px solid rgb(225, 198, 225);
+    border-radius: 100px;
+    padding: 10px 20px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--primary);
+    margin-bottom: 32px;
+}
+
+/*Header*/
+.hero {
+    min-height: 90vh;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px 40px;
+    background-color: #F0F4FF;
+}
+
+.hero h1 {
+    font-family: "Climate Crisis", sans-serif;
+    font-size: clamp(2.5rem, 4vw, 3.5rem);
+    color: black;
+    max-width: 850px;
+    margin-bottom: 24px;
+    line-height: 1;
+    position: relative;
+    z-index: 2;
+}
+
+.hero h1 span {
+    color: var(--primary);
+    white-space: nowrap;
+}
+
+.hero p {
+    font-size: 1.05rem;
+    color: black;
+    max-width: 650px;
+    margin-bottom: 56px;
+    font-weight: 400;
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    margin-bottom: 60px;
+}
+
+.btn-cta {
+    background-color: black;
+    color: white;
+    border-radius: 100px;
+    text-decoration: none;
+    padding: 15px 35px;
+    font-size: 0.85rem;
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+    gap: 12px;
+}
+
+.btn-cta:hover {
+    background-color: #333333;
+}
+
+.link-action {
+    color: black;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+.floating-card {
+    position: absolute;
+    width: clamp(220px, 20vw, 300px);
+    background-color: white;
+    padding: 12px;
+    border-radius: 30px;
+    border: 1px solid #E5E7EB;
+    overflow: hidden;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 1;
+}
+
+.floating-card img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 22px;
+    background-color: gray;
+}
+
+.card-left {
+    left: 3%;
+}
+
+.card-right {
+    right: 3%;
+}
+
+/*Features Section*/
+.features {
+    padding: 120px 80px;
+    background-color: white;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 3.5rem;
+    margin-bottom: 60px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.feature-card {
+    padding: 60px 40px;
+    border-radius: 40px;
+    background-color: white;
+    border: 1px solid #E5E7EB;
+}
+
+.f-icon-box {
+    width: 80px;
+    height: 80px;
+    background-color: #F8FAFF;
+    border-radius: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 30px;
+    font-size: 3rem;
+}
+
+.feature-card h3 {
+    font-size: 1.6rem;
+    margin-bottom: 16px;
+    font-weight: 800;
+}
+
+.feature-card p {
+    color: black;
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+/*Purple Section*/
+.purple-section {
+    background-color: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 60px 80px;
+    border-radius: 80px;
+    margin: 40px;
+}
+
+.purple-section h2 {
+    font-size: 2.5rem;
+    color: white;
+    margin-bottom: 24px;
+}
+
+.purple-section p {
+    font-size: 1.2rem;
+    max-width: 800px;
+    color: white;
+    margin: 0 auto 20px;
+}
+
+.purple-section a {
+    background-color: white;
+    color: var(--primary);
+    text-decoration: none;
+    border-radius: 100px;
+    padding: 15px 25px;
+    font-weight: 900;
+    font-size: 1.1rem;
+    display: inline-block;
+}
+
+.purple-section a:hover {
+    background-color: #E5E7EB;
+}
+
+/*Footer Section*/
+.main-footer {
+    padding: 80px 120px 40px;
+    background-color: black;
+    color: white;
+    border-top: 1px solid #333333;
+}
+
+.main-footer .footer-grid {
+    display: grid;
+    gap: 80px;
+    margin: 0 auto 80px;
+    max-width: 1200px;
+    grid-template-columns: 2fr 1fr 1fr 1fr;
+}
+
+.footer-brand .logo {
+    margin-bottom: 24px;
+}
+
+.footer-brand p {
+    color: #CCCCCC;
+    font-size: 1rem;
+    max-width: 320px;
+    line-height: 1.6;
+}
+
+.footer-brand .logo-text {
+    color: white;
+}
+
+.footer-links h4 {
+    font-size: 1.1rem;
+    color: white;
+    margin-bottom: 32px;
+    font-weight: 800;
+}
+
+.footer-links ul {
+    list-style: none;
+}
+
+.footer-links li {
+    margin-bottom: 16px;
+}
+
+.footer-links a {
+    text-decoration: none;
+    color: #CCCCCC;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.footer-links a:hover {
+    color: var(--primary);
+}
+
+.footer-bottom {
+    padding-top: 40px;
+    border-top: 1px solid #333333;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #999999;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
