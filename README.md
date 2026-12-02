@@ -1,5 +1,4 @@
-
-# SnapClass – AI-Powered Smart Attendance System
+# 🎓 SnapClass – AI-Powered Smart Attendance System
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-Flask-blue?style=for-the-badge&logo=flask" />
